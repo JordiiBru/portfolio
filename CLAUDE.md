@@ -1,7 +1,7 @@
 # Portfolio - jordibru.cloud
 
 ## Stack
-- **Astro 5.x**, static site generator
+- **Astro 7.x**, static site generator
 - Content in `src/content/*.md` (Markdown with frontmatter)
 - Pages in `src/pages/*.astro` consume content via `import('../content/<name>.md')`
 - Two layouts: `Layout.astro` (index), `ChannelLayout.astro` (section pages)
